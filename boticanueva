@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Botica Nueva - Demo E-commerce</title>
+    <!-- Incluir Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Fuente personalizada "Inter" -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f4f8; /* Color de fondo suave */
+        }
+        .carousel-item {
+            transition: opacity 0.5s ease-in-out;
+        }
+        .carousel-item.hidden {
+            opacity: 0;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Contenedor principal del demo -->
+    <div class="min-h-screen flex flex-col">
+
+        <!-- Barra de Navegación -->
+        <header class="bg-white shadow-sm sticky top-0 z-50">
+            <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+                <!-- LOGO DE IMAGEN EN LUGAR DE TEXTO -->
+                <a href="#" class="flex items-center">
+                    <img src="botica.avif" alt="Botica Nueva Logo" class="h-10">
+                </a>
+                <nav class="hidden md:flex space-x-6">
+                    <a href="#" class="text-gray-600 hover:text-teal-600 transition-colors">Inicio</a>
+                    <a href="#" class="text-gray-600 hover:text-teal-600 transition-colors">Productos</a>
+                    <a href="#" class="text-gray-600 hover:text-teal-600 transition-colors">Nosotros</a>
+                    <a href="#" class="text-gray-600 hover:text-teal-600 transition-colors">Contacto</a>
+                </nav>
+                <div class="flex items-center space-x-4">
+                    <button class="text-gray-600 hover:text-teal-600 transition-colors focus:outline-none">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.105 1.767.707 1.767H17m0-11V9a2 2 0 01-2 2H9.2M13 19h.01M17 19h.01"></path></svg>
+                    </button>
+                    <button class="md:hidden text-gray-600 hover:text-teal-600 focus:outline-none">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <main class="flex-grow">
+            <!-- Sección del Carrusel -->
+            <section class="relative w-full h-96 md:h-[500px] overflow-hidden shadow-xl rounded-b-xl mb-12">
+                <div id="carousel" class="absolute inset-0 flex">
+                    <!-- --- REEMPLAZA LAS IMÁGENES DEL CARRUSEL AQUÍ --- -->
+                    <div class="carousel-item relative w-full h-full flex-shrink-0">
+                        <img src="https://placehold.co/1200x500/A0DED9/264653?text=Bienestar+Total" alt="Promo 1" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-black bg-opacity-40 flex flex-col justify-center items-center text-center p-4">
+                            <h2 class="text-3xl md:text-5xl font-bold text-white mb-2 md:mb-4 drop-shadow-lg">Tu Salud, Nuestra Prioridad</h2>
+                            <p class="text-sm md:text-lg text-white max-w-xl drop-shadow-md hidden md:block">Ofrecemos los mejores productos farmacéuticos y de bienestar para toda la familia.</p>
+                            <a href="#" class="mt-4 px-6 py-2 bg-teal-500 hover:bg-teal-600 text-white font-medium rounded-full shadow-lg transition-transform transform hover:scale-105">Descubre Más</a>
+                        </div>
+                    </div>
+                    <div class="carousel-item relative w-full h-full flex-shrink-0 hidden">
+                        <img src="https://placehold.co/1200x500/C8A2C8/34495e?text=Cuidado+Personal" alt="Promo 2" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-black bg-opacity-40 flex flex-col justify-center items-center text-center p-4">
+                            <h2 class="text-3xl md:text-5xl font-bold text-white mb-2 md:mb-4 drop-shadow-lg">Cuidado Personal al Alcance de tu Mano</h2>
+                            <p class="text-sm md:text-lg text-white max-w-xl drop-shadow-md hidden md:block">Encuentra una amplia gama de productos para tu rutina diaria de belleza y cuidado.</p>
+                            <a href="#" class="mt-4 px-6 py-2 bg-teal-500 hover:bg-teal-600 text-white font-medium rounded-full shadow-lg transition-transform transform hover:scale-105">Explorar</a>
+                        </div>
+                    </div>
+                    <div class="carousel-item relative w-full h-full flex-shrink-0 hidden">
+                        <img src="https://placehold.co/1200x500/ADD8E6/1C4258?text=Vitaminas+y+Suplementos" alt="Promo 3" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-black bg-opacity-40 flex flex-col justify-center items-center text-center p-4">
+                            <h2 class="text-3xl md:text-5xl font-bold text-white mb-2 md:mb-4 drop-shadow-lg">Fortalece tu Inmunidad</h2>
+                            <p class="text-sm md:text-lg text-white max-w-xl drop-shadow-md hidden md:block">Suplementos de calidad para mantenerte fuerte y saludable en cualquier temporada.</p>
+                            <a href="#" class="mt-4 px-6 py-2 bg-teal-500 hover:bg-teal-600 text-white font-medium rounded-full shadow-lg transition-transform transform hover:scale-105">Comprar Ahora</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- --- Sección de Banners con Fotos de Fondo --- -->
+            <section class="container mx-auto px-4 mb-12">
+                <div class="grid md:grid-cols-2 gap-8">
+                    <!-- --- BANNER 1 --- -->
+                    <!-- REEMPLAZA ESTA IMAGEN DE FONDO -->
+                    <div class="relative bg-white shadow-lg rounded-xl overflow-hidden h-72">
+                        <img src="https://placehold.co/600x400/C0E0A0/396614?text=Medicamentos" alt="Banner medicamentos" class="w-full h-full object-cover transform scale-105">
+                        <div class="absolute inset-0 bg-teal-700 bg-opacity-60 flex flex-col justify-center items-start p-8">
+                            <h3 class="text-2xl md:text-3xl font-bold text-white mb-2 drop-shadow-md">Medicamentos Confiables</h3>
+                            <p class="text-sm md:text-base text-gray-100 mb-4 drop-shadow-sm">Encuentra todo lo que necesitas para tu botiquín.</p>
+                            <a href="#" class="px-5 py-2 bg-white text-teal-700 font-medium rounded-full shadow-md hover:bg-gray-100 transition-colors">Ver Categoría</a>
+                        </div>
+                    </div>
+
+                    <!-- --- BANNER 2 --- -->
+                    <!-- REEMPLAZA ESTA IMAGEN DE FONDO -->
+                    <div class="relative bg-white shadow-lg rounded-xl overflow-hidden h-72">
+                        <img src="https://placehold.co/600x400/98C1D9/293241?text=Cuidado+de+la+Piel" alt="Banner cuidado de la piel" class="w-full h-full object-cover transform scale-105">
+                        <div class="absolute inset-0 bg-teal-700 bg-opacity-60 flex flex-col justify-center items-start p-8">
+                            <h3 class="text-2xl md:text-3xl font-bold text-white mb-2 drop-shadow-md">Rutina de Cuidado Personal</h3>
+                            <p class="text-sm md:text-base text-gray-100 mb-4 drop-shadow-sm">Productos para una piel sana y radiante.</p>
+                            <a href="#" class="px-5 py-2 bg-white text-teal-700 font-medium rounded-full shadow-md hover:bg-gray-100 transition-colors">Comprar</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- --- Sección de Productos --- -->
+            <section class="container mx-auto px-4 py-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-center text-gray-800 mb-10">Nuestros Productos Destacados</h2>
+                
+                <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                    <!-- --- TARJETA DE PRODUCTO 1 --- -->
+                    <!-- REEMPLAZA LA IMAGEN DEL PRODUCTO AQUÍ -->
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden transition-transform transform hover:scale-105 hover:shadow-xl">
+                        <img src="Gemini_Generated_Image_3nstk33nstk33nst (1).jpg" alt="Cloruro de Magnesio" class="w-full h-48 object-cover">
+                        <div class="p-4 text-center">
+                            <h3 class="text-lg font-semibold text-gray-800">Cloruro de Magnesio</h3>
+                            <p class="text-gray-500 mt-1">Marca X</p>
+                            <p class="text-xl font-bold text-teal-600 mt-2">$25.99</p>
+                            <button class="mt-4 w-full bg-teal-500 hover:bg-teal-600 text-white font-medium py-2 rounded-full shadow-md transition-colors">Agregar al Carrito</button>
+                        </div>
+                    </div>
+                    
+                    <!-- --- TARJETA DE PRODUCTO 2 --- -->
+                    <!-- REEMPLAZA LA IMAGEN DEL PRODUCTO AQUÍ -->
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden transition-transform transform hover:scale-105 hover:shadow-xl">
+                        <img src="https://placehold.co/400x400/E8E8E8/4A4E69?text=Producto+2" alt="Producto 2" class="w-full h-48 object-cover">
+                        <div class="p-4 text-center">
+                            <h3 class="text-lg font-semibold text-gray-800">Cuidado de la Piel</h3>
+                            <p class="text-gray-500 mt-1">Marca Y</p>
+                            <p class="text-xl font-bold text-teal-600 mt-2">$15.50</p>
+                            <button class="mt-4 w-full bg-teal-500 hover:bg-teal-600 text-white font-medium py-2 rounded-full shadow-md transition-colors">Agregar al Carrito</button>
+                        </div>
+                    </div>
+
+                    <!-- --- TARJETA DE PRODUCTO 3 --- -->
+                    <!-- REEMPLAZA LA IMAGEN DEL PRODUCTO AQUÍ -->
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden transition-transform transform hover:scale-105 hover:shadow-xl">
+                        <img src="https://placehold.co/400x400/E8E8E8/4A4E69?text=Producto+3" alt="Producto 3" class="w-full h-48 object-cover">
+                        <div class="p-4 text-center">
+                            <h3 class="text-lg font-semibold text-gray-800">Vitaminas Esenciales</h3>
+                            <p class="text-gray-500 mt-1">Marca Z</p>
+                            <p class="text-xl font-bold text-teal-600 mt-2">$35.00</p>
+                            <button class="mt-4 w-full bg-teal-500 hover:bg-teal-600 text-white font-medium py-2 rounded-full shadow-md transition-colors">Agregar al Carrito</button>
+                        </div>
+                    </div>
+
+                    <!-- --- TARJETA DE PRODUCTO 4 --- -->
+                    <!-- REEMPLAZA LA IMAGEN DEL PRODUCTO AQUÍ -->
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden transition-transform transform hover:scale-105 hover:shadow-xl">
+                        <img src="https://placehold.co/400x400/E8E8E8/4A4E69?text=Producto+4" alt="Producto 4" class="w-full h-48 object-cover">
+                        <div class="p-4 text-center">
+                            <h3 class="text-lg font-semibold text-gray-800">Cuidado Capilar</h3>
+                            <p class="text-gray-500 mt-1">Marca W</p>
+                            <p class="text-xl font-bold text-teal-600 mt-2">$12.75</p>
+                            <button class="mt-4 w-full bg-teal-500 hover:bg-teal-600 text-white font-medium py-2 rounded-full shadow-md transition-colors">Agregar al Carrito</button>
+                        </div>
+                    </div>
+
+                    <!-- --- TARJETA DE PRODUCTO 5 --- -->
+                    <!-- REEMPLAZA LA IMAGEN DEL PRODUCTO AQUÍ -->
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden transition-transform transform hover:scale-105 hover:shadow-xl">
+                        <img src="https://placehold.co/400x400/E8E8E8/4A4E69?text=Producto+5" alt="Producto 5" class="w-full h-48 object-cover">
+                        <div class="p-4 text-center">
+                            <h3 class="text-lg font-semibold text-gray-800">Protector Solar Avanzado</h3>
+                            <p class="text-gray-500 mt-1">Marca C</p>
+                            <p class="text-xl font-bold text-teal-600 mt-2">$22.50</p>
+                            <button class="mt-4 w-full bg-teal-500 hover:bg-teal-600 text-white font-medium py-2 rounded-full shadow-md transition-colors">Agregar al Carrito</button>
+                        </div>
+                    </div>
+
+                    <!-- --- TARJETA DE PRODUCTO 6 --- -->
+                    <!-- REEMPLAZA LA IMAGEN DEL PRODUCTO AQUÍ -->
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden transition-transform transform hover:scale-105 hover:shadow-xl">
+                        <img src="https://placehold.co/400x400/E8E8E8/4A4E69?text=Producto+6" alt="Producto 6" class="w-full h-48 object-cover">
+                        <div class="p-4 text-center">
+                            <h3 class="text-lg font-semibold text-gray-800">Kit de Primeros Auxilios</h3>
+                            <p class="text-gray-500 mt-1">Marca D</p>
+                            <p class="text-xl font-bold text-teal-600 mt-2">$30.00</p>
+                            <button class="mt-4 w-full bg-teal-500 hover:bg-teal-600 text-white font-medium py-2 rounded-full shadow-md transition-colors">Agregar al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Pie de Página -->
+        <footer class="bg-gray-800 text-white py-8 mt-12">
+            <div class="container mx-auto px-4 text-center">
+                <p>&copy; 2024 Botica Nueva. Todos los derechos reservados.</p>
+            </div>
+        </footer>
+
+    </div>
+
+    <!-- Script para el carrusel -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const carouselItems = document.querySelectorAll('.carousel-item');
+            let currentItem = 0;
+            const totalItems = carouselItems.length;
+
+            function showItem(index) {
+                carouselItems.forEach((item, i) => {
+                    if (i === index) {
+                        item.classList.remove('hidden');
+                    } else {
+                        item.classList.add('hidden');
+                    }
+                });
+            }
+
+            function nextItem() {
+                currentItem = (currentItem + 1) % totalItems;
+                showItem(currentItem);
+            }
+
+            // Cambiar de item cada 5 segundos
+            setInterval(nextItem, 5000);
+            
+            // Mostrar el primer item al cargar
+            showItem(currentItem);
+        });
+    </script>
+</body>
+</html>
